@@ -136,6 +136,40 @@ entries:
   kube-starrocks:
   - apiVersion: v2
     appVersion: 4.1-latest
+    created: "2026-12-30T00:53:02.531392505+05:30"
+    dependencies:
+    - name: operator
+      repository: file://charts/operator
+      version: 1.11.8
+    - name: starrocks
+      repository: file://charts/starrocks
+      version: 1.11.8
+    description: kube-starrocks includes two subcharts, operator and starrocks
+    digest: f32a61fac23cf81f6fc26bb60fd56a67c6df3073726add45809025c19286cdb4
+    home: https://github.com/StarRocks/starrocks-kubernetes-operator
+    icon: https://avatars.githubusercontent.com/u/88238841
+    keywords:
+    - operator
+    - starrocks
+    - database
+    - olap
+    kubeVersion: '>=1.23.0-0'
+    maintainers:
+    - email: caixiaohua@starrocks.com
+      name: Kevin Cai
+    - email: shensida@starrocks.com
+      name: SidaShen
+    - email: yandongxiao@starrocks.com
+      name: Dongxiao Yan
+    name: kube-starrocks
+    sources:
+    - https://github.com/StarRocks/starrocks
+    type: application
+    urls:
+    - https://charts.deep.bi/helm-releases/kube-starrocks-1.11.8-deepbi.5.tgz
+    version: 1.11.8-deepbi.5
+  - apiVersion: v2
+    appVersion: 4.1-latest
     created: "2026-11-23T18:25:45.180049363+05:30"
     dependencies:
     - name: operator
@@ -205,6 +239,33 @@ entries:
   operator:
   - apiVersion: v2
     appVersion: 1.11.8
+    created: "2026-12-30T00:53:02.533970366+05:30"
+    description: A Helm chart for StarRocks operator
+    digest: 6933dae7a7144daaf0ec235cbd164de38cc050aaa1669ba5bc2c580b87bba040
+    home: https://github.com/StarRocks/starrocks-kubernetes-operator
+    icon: https://avatars.githubusercontent.com/u/88238841
+    keywords:
+    - operator
+    - starrocks
+    - database
+    - olap
+    kubeVersion: '>=1.23.0-0'
+    maintainers:
+    - email: caixiaohua@starrocks.com
+      name: Kevin Cai
+    - email: shensida@starrocks.com
+      name: SidaShen
+    - email: yandongxiao@starrocks.com
+      name: Dongxiao Yan
+    name: operator
+    sources:
+    - https://github.com/StarRocks/starrocks
+    type: application
+    urls:
+    - https://charts.deep.bi/helm-releases/operator-1.11.8-deepbi.5.tgz
+    version: 1.11.8-deepbi.5
+  - apiVersion: v2
+    appVersion: 1.11.8
     created: "2026-11-23T18:25:45.180978758+05:30"
     description: A Helm chart for StarRocks operator
     digest: ef014f3b0e7ced9ead887a28fdc5529a473e6bf5ec6eb31327036510a7510fac
@@ -258,6 +319,33 @@ entries:
     - https://charts.deep.bi/helm-releases/operator-1.11.8-deepbi.3.tgz
     version: 1.11.8-deepbi.3
   starrocks:
+  - apiVersion: v2
+    appVersion: 4.1-latest
+    created: "2026-12-30T00:53:02.537733685+05:30"
+    description: A Helm chart for StarRocks cluster
+    digest: 762ca8e3eb3bb7ce9a2273dec9a84e15fca08eb5891e44034067de77bdc0a47a
+    home: https://github.com/StarRocks/starrocks-kubernetes-operator
+    icon: https://avatars.githubusercontent.com/u/88238841
+    keywords:
+    - operator
+    - starrocks
+    - database
+    - olap
+    kubeVersion: '>=1.23.0-0'
+    maintainers:
+    - email: caixiaohua@starrocks.com
+      name: Kevin Cai
+    - email: shensida@starrocks.com
+      name: SidaShen
+    - email: yandongxiao@starrocks.com
+      name: Dongxiao Yan
+    name: starrocks
+    sources:
+    - https://github.com/StarRocks/starrocks
+    type: application
+    urls:
+    - https://charts.deep.bi/helm-releases/starrocks-1.11.8-deepbi.5.tgz
+    version: 1.11.8-deepbi.5
   - apiVersion: v2
     appVersion: 4.1-latest
     created: "2026-11-23T18:25:45.182706759+05:30"
@@ -315,6 +403,32 @@ entries:
   warehouse:
   - apiVersion: v2
     appVersion: 4.1-latest
+    created: "2026-12-30T00:53:02.539167979+05:30"
+    description: Warehouse is currently a feature of the StarRocks Enterprise Edition.
+    digest: 6796d857f401c466724ffe55edcd53c0b440798dacd9da2b1655921926cf9118
+    home: https://github.com/StarRocks/starrocks-kubernetes-operator
+    icon: https://avatars.githubusercontent.com/u/88238841
+    keywords:
+    - operator
+    - starrocks
+    - database
+    - olap
+    - multi-warehouse
+    kubeVersion: '>=1.23.0-0'
+    maintainers:
+    - email: caixiaohua@starrocks.com
+      name: Kevin Cai
+    - email: yandongxiao@starrocks.com
+      name: Dongxiao Yan
+    name: warehouse
+    sources:
+    - https://github.com/StarRocks/starrocks
+    type: application
+    urls:
+    - https://charts.deep.bi/helm-releases/warehouse-1.11.8-deepbi.5.tgz
+    version: 1.11.8-deepbi.5
+  - apiVersion: v2
+    appVersion: 4.1-latest
     created: "2026-11-23T18:25:45.183551243+05:30"
     description: Warehouse is currently a feature of the StarRocks Enterprise Edition.
     digest: 7aa5125815de89159343e023472b01d0340ddfbdc701f5e45e4ba0c790f780db
@@ -365,4 +479,4 @@ entries:
     urls:
     - https://charts.deep.bi/helm-releases/warehouse-1.11.8-deepbi.3.tgz
     version: 1.11.8-deepbi.3
-generated: "2026-11-23T18:25:45.176145907+05:30"
+generated: "2026-12-30T00:53:02.519658569+05:30"
